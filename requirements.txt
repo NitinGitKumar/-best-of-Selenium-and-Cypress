@@ -1,0 +1,7 @@
+streamlit
+oracledb
+langchain
+langchain-community
+pypdf
+ollama
+oci
